@@ -37,6 +37,7 @@
   "sameAs": [
     "https://scholar.google.com/citations?user=g9ZAtyEAAAAJ",
     "https://dblp.org/pid/306/2093",
+    "https://orcid.org/0000-0003-1504-4834",
     "https://github.com/SyedUmaidAhmed",
     "https://www.linkedin.com/in/syed-umaid-ahmed-370680116/",
     "https://www.researchgate.net/profile/Syed-Ahmed-86"
@@ -129,9 +130,15 @@
   .pubs .tag { color: var(--muted); }
   .pubs li > a { white-space: nowrap; }
 
+  .service { list-style: none; padding: 0 0 0 19px; }
+  .service li { margin-bottom: 6px; }
+  .service .j { display: inline-block; margin-right: 14px; font-weight: 600; color: var(--head); white-space: nowrap; }
+  .count { color: var(--muted); }
+
   footer { margin-top: 44px; padding-top: 16px; border-top: 1px solid var(--rule); color: var(--muted); font-size: 13.5px; }
 
   @media (max-width: 860px) {
+    html { scroll-padding-top: 96px; }
     .page { display: block; padding: 0 20px; }
     .side { position: static; padding: 30px 0 22px; }
     .photo { width: 170px; }
@@ -140,6 +147,8 @@
     .news { padding-left: 0; }
     .news li { gap: 14px; }
     .pubs li { padding-left: 0; }
+    .service { padding-left: 0; }
+    .service .j { white-space: normal; }
   }
   @media print { .side, nav { position: static; } }
 </style>
@@ -162,7 +171,8 @@
     <p class="links">
       <!-- Upload cv.pdf to the repo, then move this link out of the comment: <a href="cv.pdf">CV</a> <span>|</span> -->
       <a href="https://scholar.google.com/citations?user=g9ZAtyEAAAAJ" rel="me">Google Scholar</a> <span>|</span>
-      <a href="https://dblp.org/pid/306/2093" rel="me">dblp</a><br>
+      <a href="https://dblp.org/pid/306/2093" rel="me">dblp</a> <span>|</span>
+      <a href="https://orcid.org/0000-0003-1504-4834" rel="me">ORCID</a><br>
       <a href="https://github.com/SyedUmaidAhmed" rel="me">GitHub</a> <span>|</span>
       <a href="https://www.linkedin.com/in/syed-umaid-ahmed-370680116/" rel="me">LinkedIn</a> <span>|</span>
       <a href="https://www.researchgate.net/profile/Syed-Ahmed-86" rel="me">ResearchGate</a>
@@ -222,6 +232,20 @@
           <li><time datetime="2022-09">09/2022</time><span>Starting my Ph.D. at <b>FAST-NUCES</b>, Karachi.</span></li>
         </ul>
       </details>
+    </section>
+
+    <section id="service">
+      <h2>Current Service Appointments</h2>
+      <ul class="service">
+        <li>Reviewer &ndash;
+          <span class="j">Pattern Recognition</span>
+          <span class="j">Neurocomputing</span>
+          <span class="j">IEEE T-ITS</span>
+          <span class="j">IEEE Sensors Journal</span>
+          <span class="j">IEEE Access</span>
+          <span class="j">Data in Brief</span>
+        </li>
+      </ul>
     </section>
 
     <section id="publications">
@@ -400,10 +424,16 @@
 
     <section id="activities">
       <h2>Academic Activities</h2>
-      <h3>Journal Reviewing</h3>
+      <h3>Reviewer &ndash; International Journals</h3>
       <ul>
-        <li><em>Pattern Recognition</em> (Elsevier), invited reviewer, 2026</li>
+        <li>Pattern Recognition (Elsevier) <span class="count">&ndash; 7 reviews, 2026</span></li>
+        <li>IEEE Transactions on Intelligent Transportation Systems (T-ITS) <span class="count">&ndash; 2 reviews, 2023</span></li>
+        <li>Neurocomputing (Elsevier) <span class="count">&ndash; 1 review, 2026</span></li>
+        <li>Data in Brief (Elsevier) <span class="count">&ndash; 1 review, 2026</span></li>
+        <li>IEEE Sensors Journal <span class="count">&ndash; 1 review, 2019</span></li>
+        <li>IEEE Access <span class="count">&ndash; 1 review, 2019</span></li>
       </ul>
+      <p style="margin:10px 0 0 19px">13 verified reviews for 6 journals, recorded on my <a href="https://orcid.org/0000-0003-1504-4834">ORCID record</a>.</p>
       <h3>Summer Schools</h3>
       <ul>
         <li>Erasmus+ CATCH_VR Summer School 2026: Bootcamp on Immersive Technologies, IoT and Digital Twin, GIK Institute, August 2026</li>
